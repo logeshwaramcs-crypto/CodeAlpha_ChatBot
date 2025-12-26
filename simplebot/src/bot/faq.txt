@@ -1,0 +1,75 @@
+hi = Hello! How can I help you?
+hello = Hi there! What can I do for you?
+
+who are you = I am an AI chatbot created to help you learn Java programming.
+what can you do = I can answer questions about Java, programming, and learning paths.
+
+java = Java is used for web, mobile, desktop, and enterprise applications.
+what is java = Java is an object oriented programming language.
+who created java = Java was created by James Gosling.
+
+java learn programming = You can learn Java by practicing daily and building projects.
+how to learn java = Learn core Java, OOP concepts, and practice coding every day.
+learn java = Start with basics, then move to OOP and build small projects.
+java programming learn = Practice Java daily and solve problems to improve skills.
+
+what is oop = OOP stands for Object Oriented Programming.
+oop concepts = The main OOP concepts are encapsulation, inheritance, polymorphism, and abstraction.
+
+what is class = A class is a blueprint for creating objects in Java.
+what is object = An object is an instance of a class.
+
+what is mysql = MySQL is a relational database management system.
+what is database = A database is used to store and manage data.
+
+bye = Goodbye! Happy learning 😊
+
+joke = Why do programmers prefer dark mode? Because light attracts bugs! 🐛
+fun fact = Did you know? Java was originally called Oak! 🌳
+tell me a joke = I would tell you a UDP joke, but you might not get it! 😜
+random fact = Octopuses have three hearts! ❤️❤️❤️
+
+what is java = Java is a high-level, class-based, object-oriented programming language.
+oop concepts = OOP stands for Object-Oriented Programming. It includes Encapsulation, Inheritance, Polymorphism, and Abstraction.
+java datatype = Common Java datatypes include int, float, double, char, boolean, and String.
+how to declare variable in java = You declare a variable like: int age = 25;
+for loop in java = A for loop syntax: for(int i=0; i<10; i++){ System.out.println(i); }
+java string functions = Some common String functions: length(), charAt(), substring(), equals(), toUpperCase().
+what is inheritance = Inheritance allows a class to acquire properties and methods of another class.
+difference between == and equals in java = == compares reference; equals() compares content.
+what is interface in java = An interface is a blueprint of a class with abstract methods.
+exception handling java = Exception handling uses try, catch, and finally blocks to handle runtime errors.
+
+what is web development = Web development is the process of building websites or web applications using programming languages, frameworks, and tools.
+front end vs back end = Frontend is what users see and interact with, using HTML, CSS, JS. Backend handles servers, databases, and logic using languages like Java, Python, PHP.
+what is database = A database is a structured collection of data stored electronically, often managed with SQL or NoSQL systems.
+sql vs nosql = SQL databases are relational, structured, and use tables. NoSQL databases are non-relational, flexible, and can store JSON or key-value data.
+what is api = API (Application Programming Interface) allows different software systems to communicate with each other.
+rest api = REST API is a web service that uses HTTP methods to perform CRUD operations.
+what is ai = Artificial Intelligence is the simulation of human intelligence in machines that can learn, reason, and solve problems.
+what is ml = Machine Learning is a subset of AI where systems learn patterns from data to make predictions or decisions.
+what is deep learning = Deep Learning is a subset of ML using neural networks with multiple layers to model complex patterns.
+what is cloud computing = Cloud computing is storing, managing, and processing data over the internet instead of a local server or personal computer.
+saas vs paas vs iaas = SaaS delivers software over the internet, PaaS provides a platform for development, IaaS offers virtualized computing resources.
+what is git = Git is a version control system used to track changes in source code during software development.
+github vs gitlab = GitHub and GitLab are platforms for hosting Git repositories with collaboration, CI/CD, and project management features.
+what is docker = Docker is a platform that uses containers to run applications consistently across different environments.
+what is kubernetes = Kubernetes is an orchestration system for managing containerized applications at scale.
+what is networking = Networking is connecting computers and devices to share data and resources.
+what is ip address = An IP address is a unique identifier assigned to devices on a network for communication.
+what is dns = DNS (Domain Name System) translates domain names into IP addresses so computers can locate each other.
+what is http vs https = HTTP is a protocol for web communication. HTTPS is HTTP with encryption (SSL/TLS) for secure communication.
+what is vpn = A VPN (Virtual Private Network) secures internet connections by encrypting data and hiding your IP address.
+what is cybersecurity = Cybersecurity protects systems, networks, and data from digital attacks.
+what is firewall = A firewall is a network security device or software that blocks unauthorized access while allowing legitimate traffic.
+what is programming language = A programming language is a formal language used to write instructions that a computer can execute.
+what is framework = A framework is a pre-built set of tools and code that helps developers build applications faster.
+what is api testing = API testing checks if APIs work correctly, reliably, and securely according to requirements.
+what is cloud storage = Cloud storage is saving files and data on remote servers accessed over the internet.
+what is iot = IoT (Internet of Things) connects everyday devices to the internet for monitoring and control.
+what is blockchain = Blockchain is a decentralized digital ledger that records transactions securely across multiple computers.
+what is smart contract = Smart contracts are self-executing contracts on blockchain that run when predefined conditions are met.
+what is devops = DevOps is a culture and set of practices to automate and improve software delivery and collaboration between dev and operations.
+what is agile = Agile is a methodology for iterative and collaborative software development focused on delivering value quickly.
+what is scrum = Scrum is an Agile framework with roles, events, and artifacts for managing and delivering software projects.
+what is ai chatbot = An AI chatbot is software that simulates human conversation using NLP and machine learning.
